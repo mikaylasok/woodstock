@@ -1,0 +1,35 @@
+.acid {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  display: block; 
+}
+
+
+
+@font-face {
+  font-family: 'GetaiGrotesk';
+  src: url('../fonts/DTGetaiGroteskDisplay-Black.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+.header {
+	position: absolute;
+
+	font-family: 'GetaiGrotesk', sans-serif;
+	font-size: 100px;
+}
+
+.header.one {
+	opacity: 25%;
+}
+
+.header.two {
+	opacity: 50%;
+}
+
+.header.three {
+	opacity: 100%;
+}
